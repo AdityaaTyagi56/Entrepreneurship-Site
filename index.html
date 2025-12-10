@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenHome - Sustainable Living</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+            colors: {
+              emerald: {
+                850: '#064e3b',
+                900: '#022c22',
+                950: '#011c16',
+              },
+              brand: {
+                dark: '#011c16', // Deepest green
+                primary: '#0F382F', // Secondary dark
+                accent: '#2DD4BF', // Turquoise
+                highlight: '#34D399', // Bright Green
+              }
+            },
+            animation: {
+              'float': 'float 20s ease-in-out infinite',
+              'float-delayed': 'float 25s ease-in-out infinite reverse',
+              'spin-slow': 'spin 60s linear infinite',
+              'pulse-slow': 'pulse 10s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                '50%': { transform: 'translateY(-50px) rotate(5deg)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar for better aesthetics */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #011c16; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2DD4BF; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #34D399; 
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        background-color: #011c16;
+        color: #ecfdf5;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "framer-motion": "https://esm.sh/framer-motion@11.11.11",
+    "lucide-react": "https://esm.sh/lucide-react@0.454.0",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react": "https://esm.sh/react@18.3.1",
+    "@google/genai": "https://esm.sh/@google/genai@0.2.1"
+  }
+}
+</script>
+</head>
+  <body class="antialiased bg-brand-dark overflow-x-hidden selection:bg-brand-accent selection:text-brand-dark">
+    <div id="root"></div>
+  </body>
+</html>
